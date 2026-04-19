@@ -1,0 +1,16 @@
+# Node
+node_modules/
+build/
+
+# .NET
+bin/
+obj/
+
+# VS
+.vs/
+
+# Logs
+*.log
+
+# Env
+.env
